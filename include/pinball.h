@@ -19,10 +19,11 @@ struct ball {
     int numAng;
 } pinballs[2];
 
-int             gameover = 0;
-ALLEGRO_DISPLAY *display;
-ALLEGRO_BITMAP  *background;
-ALLEGRO_BITMAP  *paddleBuffer;
+int                  gameover = 0;
+ALLEGRO_DISPLAY     *display;
+ALLEGRO_EVENT_QUEUE *event_queue;
+ALLEGRO_BITMAP      *background;
+ALLEGRO_BITMAP      *paddleBuffer;
 
 collisionMap *map;
 collisionMap *paddleMap;
